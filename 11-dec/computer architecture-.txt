@@ -1,0 +1,18 @@
+1.computer architecture-
+It refes to design, structure and operational principles of a computer design. It is the conceptual blueprint that defines how hardware components interact to process data and execute programs. computer architecture blends both engineering and abstraction,covering everything from low-level electronic circuits to high-level programming interface.
+The major part of architecture is the Instruction set Architecture(ISA), which specifies the set of commands a processor can understand and execute. The ISA acts as the interface between software and hardware, ensuring that programs written for one type of processor can be executed correctly on any hardware that follows the same instruction set.
+It also encompasses the organization of memory ,which includes registers, cache memory, RAM and secondary storages. This is arranged in a hierarchy where each level differs in speed size and distance from the CPU.
+
+2.CPU and Cores
+The CPU is the primary component responsible for executing instructions and managing the overall operation of a computer system. Often called the "brain" of the computer, the CPU interprets commands from software, performs calculations, and control data flow throughout the system. Every task performed by a computer from opening applications to processing complex algorithms  depends on the CPU's ability to quickly fetch, decode, and execute instruction. This cycle known as the fetch-decode- execute loops, runs billions of times per second, allowing the computer to carry our operations rapidly and efficiently
+The CPU is composed of several internal parts that works together to process data. The Arithmetic logic unit(ALU) handles mathematical and logical operations, while the Control unit(CU) directs the movement of data and ensures instructions are processed in the correct sequence.
+
+In modern computing, performances is greatly enhanced through the ude of multiplr processor cores. A core is essentially an independent processing unit within the CPU. Early computers had only one core, meaning they could handle only one instruction stream at a time. Today, most CPUs contain dual-core, quad-core, hexa-core, octa-core, or even more cores, allowing them to perform multiple tasks simultaneously. Each core can run its own set of instructions, which significantly improves multitasking and increases the overall processing power of the system.
+The CPU and its core form the central engines of a computer system. The CPU executes instruction and manages operations while cores enable multitasking anf faster processing of complex tasks
+
+3.RAM and cache
+RAM and cache are two essential components that determine the speed and efficiency of computer system. RAM is a volatile, high speed temporary memory used to store data, application, and operation system instructions that are currently in use, allowing the CPU to access quickly while cache is organized in levels:
+L1-smallest and fastest
+L2-slightly larger and slow
+L3- largest and shared among CPU cores
+Cache foem a memory hierarchy that ensures quick data retrival, smooth system pergormance, and efficient CPU operation.
